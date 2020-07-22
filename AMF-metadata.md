@@ -41,7 +41,7 @@ and Bloom-filter-specific parameters are included such as `ms:hashes` and `ms:bi
   </amf/my-dataset?query=...#object> ms:variable rdf:object.
 }
 ```
-**Listing 1**:Self-descriptive AMF metadata in a TPF response for ex:mysubject ?p ?o, which allows intelligent clients to detect, interpret and make use it.
+**Listing 1**: Self-descriptive AMF metadata in a TPF response for ex:mysubject ?p ?o, which allows intelligent clients to detect, interpret and make use it.
 
 ```
 </amf/my-dataset?query=...#predicate> a ms:BloomFilter;
@@ -50,4 +50,4 @@ and Bloom-filter-specific parameters are included such as `ms:hashes` and `ms:bi
   ms:hashes "10"^^xsd:integer;
   ms:bits "3451"^^xsd:integer.
 ```
-**Listing 2**:Out-of-band AMF details for the AMF of the predicate component in Listing 1, which exists in the document </amf/my-dataset?query=...#predicate> that can be followed by clients through dereferencing.
+**Listing 2**: Out-of-band AMF details for the AMF of the predicate component in Listing 1, which exists in the document </amf/my-dataset?query=...#predicate> that can be followed by clients through dereferencing.
